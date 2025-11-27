@@ -1,0 +1,24 @@
+project-1-DYA04/
+
+# Build directories
+cmake-build-*/
+build/
+out/
+
+# IDE settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+
+# CMake cache
+CMakeCache.txt
+CMakeFiles/
